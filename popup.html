@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Paraphraser</title>
+    <style>
+      body {
+        width: 300px;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+      }
+      #output {
+        padding: 10px;
+        border: 1px solid #ddd;
+        margin-top: 10px;
+      }
+      button {
+        padding: 10px;
+        width: 100%;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      button:hover {
+        background-color: #45a049;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>AI Paraphraser</h2>
+    <textarea id="input" placeholder="Selected text will appear here..." rows="5" style="width: 100%;"></textarea>
+    <button id="btn">Paraphrase</button>
+    <div id="output">Paraphrased text will appear here.</div>
+    <script src="config.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

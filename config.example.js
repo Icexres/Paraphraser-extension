@@ -1,0 +1,2 @@
+const API_TOKEN = "YOUR_API_TOKEN_HERE";
+const API_URL = "YOUR_API_URL_HERE";
